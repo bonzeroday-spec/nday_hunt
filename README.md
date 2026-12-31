@@ -1,8 +1,10 @@
 # nday-hunt
 
-把“一个 CVE / 一类漏洞”变成“一份带证据、按优先级排序的目标清单”。
+**把“一个 CVE / 一类漏洞”变成“一份带证据、按优先级排序的目标清单”。**
 
 `nday-hunt` 是一个轻量的 1day/nday 测绘与验证工具：
+
+[English](README_EN.md) | 中文
 
 ```text
 CVE 情报（KEV / NVD / EPSS / nuclei-templates）
@@ -19,7 +21,7 @@ httpx 指纹 → nuclei 模板验证 → SQLite 落库 → 评分排序 → top 
 
 不依赖 FOFA 付费 API；单文件 Python 脚本（仅标准库）+ 本机已安装的 ProjectDiscovery 工具。
 
-> 请仅在获得授权的资产上使用。
+> **免责声明：** 本项目仅用于授权的红队演练、安全研究和教育用途。使用前请阅读 [DISCLAIMER.md](DISCLAIMER.md)。
 
 ---
 
@@ -262,7 +264,9 @@ nday-hunt/
 ├── config.example.json
 ├── .gitignore
 ├── LICENSE
-└── README.md
+├── README.md                    # 中文
+├── README_EN.md                 # English
+└── DISCLAIMER.md                # 免责声明（中英）
 ```
 
 Agent 集成：把 `skills/nday-hunt/SKILL.md` 放进你的 Agent skill 目录（例如 `.agents/skills/nday-hunt/SKILL.md`），或把本仓库作为 skill 根目录。
@@ -277,6 +281,13 @@ Agent 集成：把 `skills/nday-hunt/SKILL.md` 放进你的 Agent skill 目录�
 - NVD 无 key 时有速率限制（约 5 请求 / 30 秒）。
 - nuclei 命中只代表模板层面的响应匹配，利用前仍需人工复核版本、配置和补丁状态。
 - `poc` 字段未自动回填。
+
+---
+
+## 免责声明
+
+本项目是面向红队演练与安全研究的工具，仅可在你拥有或已获得明确书面授权的资产上使用。
+不得用于任何违法或未经授权的行为。完整声明见 [DISCLAIMER.md](DISCLAIMER.md)。
 
 ---
 

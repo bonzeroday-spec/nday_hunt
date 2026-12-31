@@ -86,4 +86,4 @@ python3 nday_hunt.py hunt --cve CVE-2024-XXXX --domain example.com --top 20
 - 主动流量（httpx / nuclei）默认走 `HTTPS_PROXY`；本机/内网地址自动直连。
 - 免费平台额度有限，查询结果会缓存 24 小时。
 - 命中后的正式落库请接入你自己的资产库/漏洞库；`nday.db` 是线索库。
-- 只在授权范围内使用。
+- 本技能仅用于授权的红队演练、安全研究与教育用途；不得用于任何违法或未授权行为。详见仓库根目录 `DISCLAIMER.md`。
