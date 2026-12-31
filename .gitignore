@@ -1,0 +1,36 @@
+# local data & runtime
+*.db*
+*.sqlite*
+runs/
+*.jsonl
+top.json
+*.log
+
+# secrets / local config
+.env
+.env.*
+config.json
+*.pem
+*.key
+*.ppk
+id_rsa*
+id_ed25519*
+
+# python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# editors / OS
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+
+# archives
+*.zip
+*.tar.gz
+*.encode

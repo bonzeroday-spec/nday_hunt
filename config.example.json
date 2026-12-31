@@ -1,0 +1,10 @@
+{
+  "env": {
+    "ZOOMEYE_KEY": "",
+    "ZOOMEYE_API_BASE": "https://api.zoomeye.ai",
+    "QUAKE_KEY": "",
+    "HUNTER_KEY": "",
+    "NVD_API_KEY": "",
+    "URLSCAN_KEY": ""
+  }
+}
